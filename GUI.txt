@@ -1,0 +1,4 @@
+JAVA HOW TO PROGRAM
+
+1. Dialog1
+2. DrawPanelTest
